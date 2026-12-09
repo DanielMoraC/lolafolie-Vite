@@ -49,7 +49,7 @@ export function Hero({ heroData }: HeroProps) {
                 </div>
             </div>
 
-            <div className="img max-w-full md:max-w-35/100">
+            <div className="img max-w-full md:max-w-30/100">
                 <img loading="lazy" src={heroData.heroBook.img} alt={heroData.heroBook.title} />
             </div>
         </div>
